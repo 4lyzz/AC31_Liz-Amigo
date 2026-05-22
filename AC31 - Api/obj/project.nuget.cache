@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wPguASwI8iw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\elsaa\\OneDrive\\Desktop\\CLASE\\ENTORNS\\AC31 - Api\\AC31 - Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\elsaa\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\elsaa\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}

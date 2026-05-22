@@ -1,0 +1,14 @@
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\bin\Debug\net10.0\AC31 - Api.exe
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\bin\Debug\net10.0\AC31 - Api.deps.json
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\bin\Debug\net10.0\AC31 - Api.runtimeconfig.json
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\bin\Debug\net10.0\AC31 - Api.dll
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\bin\Debug\net10.0\AC31 - Api.pdb
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.AssemblyInfoInputs.cache
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.AssemblyInfo.cs
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.csproj.CoreCompileInputs.cache
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.dll
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\refint\AC31 - Api.dll
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.pdb
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\AC31 - Api.genruntimeconfig.cache
+C:\Users\elsaa\OneDrive\Desktop\CLASE\ENTORNS\AC31 - Api\obj\Debug\net10.0\ref\AC31 - Api.dll
